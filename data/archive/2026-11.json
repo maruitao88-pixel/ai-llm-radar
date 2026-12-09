@@ -3087,7 +3087,7 @@
       "model": null,
       "scoredAt": "2026-11-02T22:55:22.209Z"
     },
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-02T22:55:22.209Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -44225,7 +44225,7 @@
       "scoredAt": "2026-11-12T03:04:56.173Z"
     },
     "image": null,
-    "heat": 16,
+    "heat": 17,
     "firstSeen": "2026-11-12T03:04:56.173Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -51656,7 +51656,7 @@
       "scoredAt": "2026-11-14T02:29:23.892Z"
     },
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-14T02:29:23.892Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -56158,7 +56158,7 @@
       "scoredAt": "2026-11-15T01:57:37.580Z"
     },
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-15T01:57:37.580Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -57874,7 +57874,7 @@
       "scoredAt": "2026-11-16T02:12:46.537Z"
     },
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-16T02:12:46.537Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -61806,7 +61806,7 @@
       "worktrees",
       "Rust"
     ],
-    "engagement": 420,
+    "engagement": 431,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -70933,7 +70933,7 @@
       "model": null,
       "scoredAt": "2026-11-19T03:34:31.864Z"
     },
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-19T03:34:31.864Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -71122,7 +71122,7 @@
       "model": null,
       "scoredAt": "2026-11-19T03:34:31.864Z"
     },
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-19T03:34:31.864Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -72481,7 +72481,7 @@
       "model": null,
       "scoredAt": "2026-11-19T03:34:31.864Z"
     },
-    "heat": 34,
+    "heat": 33,
     "firstSeen": "2026-11-19T03:34:31.864Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -74036,7 +74036,7 @@
       "inference",
       "Python"
     ],
-    "engagement": 3287,
+    "engagement": 3320,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -78470,7 +78470,7 @@
       "model": null,
       "scoredAt": "2026-11-20T03:24:00.078Z"
     },
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-20T03:24:00.078Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -79731,7 +79731,7 @@
       "llm",
       "TypeScript"
     ],
-    "engagement": 537,
+    "engagement": 541,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -79745,7 +79745,7 @@
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -80368,7 +80368,7 @@
       "model": null,
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -80588,7 +80588,7 @@
       "model": null,
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -80754,7 +80754,7 @@
       "model": null,
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -81167,7 +81167,7 @@
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -81306,7 +81306,7 @@
       "model": null,
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
-    "heat": 35,
+    "heat": 34,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -85668,7 +85668,7 @@
       "scoredAt": "2026-11-22T02:17:15.126Z"
     },
     "image": null,
-    "heat": 18,
+    "heat": 17,
     "firstSeen": "2026-11-22T02:17:15.126Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -87942,7 +87942,7 @@
       "antigravity-cli",
       "TypeScript"
     ],
-    "engagement": 4727,
+    "engagement": 4971,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -87977,7 +87977,7 @@
       "durable-execution",
       "TypeScript"
     ],
-    "engagement": 6,
+    "engagement": 7,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -88044,7 +88044,7 @@
       "antigravity",
       "JavaScript"
     ],
-    "engagement": 187,
+    "engagement": 189,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -88113,7 +88113,7 @@
       "codex",
       "TypeScript"
     ],
-    "engagement": 5103,
+    "engagement": 5114,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -89335,7 +89335,7 @@
       "model": null,
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -91680,7 +91680,7 @@
       "model": null,
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -91734,7 +91734,7 @@
       "model": null,
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
-    "heat": 36,
+    "heat": 35,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -92831,7 +92831,7 @@
       "image-generation",
       "Python"
     ],
-    "engagement": 181,
+    "engagement": 189,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -92845,7 +92845,7 @@
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -93089,7 +93089,7 @@
       "android",
       "Python"
     ],
-    "engagement": 4020,
+    "engagement": 4114,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -93284,7 +93284,7 @@
       "short-video-generator",
       "TypeScript"
     ],
-    "engagement": 578,
+    "engagement": 579,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -93298,7 +93298,7 @@
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -94106,7 +94106,7 @@
       "model": null,
       "scoredAt": "2026-11-25T04:55:05.476Z"
     },
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-25T04:55:05.476Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -95390,7 +95390,7 @@
       "model": null,
       "scoredAt": "2026-11-25T04:55:05.476Z"
     },
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-25T04:55:05.476Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -95606,7 +95606,7 @@
       "model": null,
       "scoredAt": "2026-11-25T04:55:05.476Z"
     },
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-25T04:55:05.476Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -97377,7 +97377,7 @@
       "ai-team",
       "TypeScript"
     ],
-    "engagement": 881,
+    "engagement": 919,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -97988,7 +97988,7 @@
       "ai-observability",
       "Python"
     ],
-    "engagement": 47,
+    "engagement": 53,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -99361,7 +99361,7 @@
       "model": null,
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -100741,7 +100741,7 @@
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
     "image": null,
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -100888,7 +100888,7 @@
       "model": null,
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -100915,7 +100915,7 @@
       "model": null,
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
-    "heat": 27,
+    "heat": 26,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -101037,7 +101037,7 @@
       "model": null,
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -102538,7 +102538,7 @@
       "scoredAt": "2026-11-26T04:11:23.562Z"
     },
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-11-26T04:11:23.562Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -103802,7 +103802,7 @@
       "model": null,
       "scoredAt": "2026-11-27T04:17:55.489Z"
     },
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-27T04:17:55.489Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -104223,7 +104223,7 @@
       "model": null,
       "scoredAt": "2026-11-27T04:17:55.489Z"
     },
-    "heat": 38,
+    "heat": 37,
     "firstSeen": "2026-11-27T04:17:55.489Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -106451,7 +106451,7 @@
       "diffusion-models",
       "Python"
     ],
-    "engagement": 285,
+    "engagement": 297,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -106465,7 +106465,7 @@
       "scoredAt": "2026-11-27T04:17:55.489Z"
     },
     "image": null,
-    "heat": 26,
+    "heat": 27,
     "firstSeen": "2026-11-27T04:17:55.489Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -106652,7 +106652,7 @@
       "edge-ai",
       "Python"
     ],
-    "engagement": 3569,
+    "engagement": 3597,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -106867,7 +106867,7 @@
       "model": null,
       "scoredAt": "2026-11-28T03:56:48.017Z"
     },
-    "heat": 29,
+    "heat": 28,
     "firstSeen": "2026-11-28T03:56:48.017Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -107960,7 +107960,7 @@
       "model": null,
       "scoredAt": "2026-11-28T03:56:48.017Z"
     },
-    "heat": 28,
+    "heat": 27,
     "firstSeen": "2026-11-28T03:56:48.017Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -108074,7 +108074,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 6620,
+    "engagement": 6774,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -108088,7 +108088,7 @@
       "scoredAt": "2026-11-28T03:56:48.017Z"
     },
     "image": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-28T03:56:48.017Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -110237,7 +110237,7 @@
     "tags": [
       "Hacker News"
     ],
-    "engagement": 536,
+    "engagement": 537,
     "aiSelected": true,
     "origin": "hackernews",
     "aiNote": null,
@@ -110251,7 +110251,7 @@
       "scoredAt": "2026-11-30T03:29:15.429Z"
     },
     "image": null,
-    "heat": 37,
+    "heat": 36,
     "firstSeen": "2026-11-30T03:29:15.429Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -110618,7 +110618,7 @@
       "scoredAt": "2026-11-30T03:29:15.429Z"
     },
     "image": null,
-    "heat": 38,
+    "heat": 36,
     "firstSeen": "2026-11-30T03:29:15.429Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -112092,7 +112092,7 @@
       "llm",
       "Python"
     ],
-    "engagement": 1290,
+    "engagement": 1298,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -112106,7 +112106,7 @@
       "scoredAt": "2026-11-30T03:29:15.429Z"
     },
     "image": null,
-    "heat": 31,
+    "heat": 32,
     "firstSeen": "2026-11-30T03:29:15.429Z",
     "fetchedAt": null,
     "titleZh": null,
