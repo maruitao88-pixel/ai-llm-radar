@@ -13719,7 +13719,7 @@
       "model": null,
       "scoredAt": "2026-11-05T02:30:49.553Z"
     },
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-05T02:30:49.553Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -19128,7 +19128,7 @@
       "scoredAt": "2026-11-06T02:30:40.141Z"
     },
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-06T02:30:40.141Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -19452,7 +19452,7 @@
       "model": null,
       "scoredAt": "2026-11-25T04:55:05.476Z"
     },
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-25T04:55:05.476Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -19965,7 +19965,7 @@
       "model": null,
       "scoredAt": "2026-11-06T02:30:40.141Z"
     },
-    "heat": 31,
+    "heat": 30,
     "firstSeen": "2026-11-06T02:30:40.141Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -29714,7 +29714,7 @@
       "scoredAt": "2026-11-09T01:45:31.687Z"
     },
     "image": null,
-    "heat": 26,
+    "heat": 25,
     "firstSeen": "2026-11-09T01:45:31.687Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -36505,7 +36505,7 @@
       "scoredAt": "2026-11-11T01:57:58.365Z"
     },
     "image": null,
-    "heat": 25,
+    "heat": 24,
     "firstSeen": "2026-11-11T01:57:58.365Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -42478,7 +42478,7 @@
       "scoredAt": "2026-11-12T03:04:56.173Z"
     },
     "image": null,
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-12T03:04:56.173Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -44225,7 +44225,7 @@
       "scoredAt": "2026-11-12T03:04:56.173Z"
     },
     "image": null,
-    "heat": 16,
+    "heat": 15,
     "firstSeen": "2026-11-12T03:04:56.173Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -51656,7 +51656,7 @@
       "scoredAt": "2026-11-14T02:29:23.892Z"
     },
     "image": null,
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-14T02:29:23.892Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -56440,7 +56440,7 @@
       "scoredAt": "2026-11-15T01:57:37.580Z"
     },
     "image": null,
-    "heat": 24,
+    "heat": 22,
     "firstSeen": "2026-11-15T01:57:37.580Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -58180,7 +58180,7 @@
       "model": null,
       "scoredAt": "2026-11-16T02:12:46.537Z"
     },
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-16T02:12:46.537Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -59814,7 +59814,7 @@
       "scoredAt": "2026-11-17T04:33:15.070Z"
     },
     "image": null,
-    "heat": 16,
+    "heat": 15,
     "firstSeen": "2026-11-17T04:33:15.070Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -80368,7 +80368,7 @@
       "model": null,
       "scoredAt": "2026-11-21T03:15:25.210Z"
     },
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-21T03:15:25.210Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -104250,7 +104250,7 @@
       "model": null,
       "scoredAt": "2026-11-27T04:17:55.489Z"
     },
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-27T04:17:55.489Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -107960,7 +107960,7 @@
       "model": null,
       "scoredAt": "2026-11-28T03:56:48.017Z"
     },
-    "heat": 24,
+    "heat": 23,
     "firstSeen": "2026-11-28T03:56:48.017Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -108074,7 +108074,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9221,
+    "engagement": 9349,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -109624,7 +109624,7 @@
       "scoredAt": "2026-11-29T03:04:17.875Z"
     },
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-29T03:04:17.875Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -109659,7 +109659,7 @@
       "scoredAt": "2026-11-29T03:04:17.875Z"
     },
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-29T03:04:17.875Z",
     "fetchedAt": null,
     "titleZh": null,
