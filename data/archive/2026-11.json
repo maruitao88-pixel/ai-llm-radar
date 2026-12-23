@@ -29714,7 +29714,7 @@
       "scoredAt": "2026-11-09T01:45:31.687Z"
     },
     "image": null,
-    "heat": 25,
+    "heat": 26,
     "firstSeen": "2026-11-09T01:45:31.687Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -36505,7 +36505,7 @@
       "scoredAt": "2026-11-11T01:57:58.365Z"
     },
     "image": null,
-    "heat": 24,
+    "heat": 25,
     "firstSeen": "2026-11-11T01:57:58.365Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -42478,7 +42478,7 @@
       "scoredAt": "2026-11-12T03:04:56.173Z"
     },
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-12T03:04:56.173Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -51656,7 +51656,7 @@
       "scoredAt": "2026-11-14T02:29:23.892Z"
     },
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-11-14T02:29:23.892Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -56440,7 +56440,7 @@
       "scoredAt": "2026-11-15T01:57:37.580Z"
     },
     "image": null,
-    "heat": 22,
+    "heat": 23,
     "firstSeen": "2026-11-15T01:57:37.580Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -60875,7 +60875,7 @@
       "model": null,
       "scoredAt": "2026-11-17T04:33:15.070Z"
     },
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-17T04:33:15.070Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -73439,7 +73439,7 @@
       "scoredAt": "2026-11-19T03:34:31.864Z"
     },
     "image": null,
-    "heat": 21,
+    "heat": 20,
     "firstSeen": "2026-11-19T03:34:31.864Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -108074,7 +108074,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9349,
+    "engagement": 9404,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
@@ -108088,7 +108088,7 @@
       "scoredAt": "2026-11-28T03:56:48.017Z"
     },
     "image": null,
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-28T03:56:48.017Z",
     "fetchedAt": null,
     "titleZh": null,
