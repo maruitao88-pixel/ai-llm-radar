@@ -29714,7 +29714,7 @@
       "scoredAt": "2026-11-09T01:45:31.687Z"
     },
     "image": null,
-    "heat": 26,
+    "heat": 27,
     "firstSeen": "2026-11-09T01:45:31.687Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -36505,7 +36505,7 @@
       "scoredAt": "2026-11-11T01:57:58.365Z"
     },
     "image": null,
-    "heat": 25,
+    "heat": 26,
     "firstSeen": "2026-11-11T01:57:58.365Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -44225,7 +44225,7 @@
       "scoredAt": "2026-11-12T03:04:56.173Z"
     },
     "image": null,
-    "heat": 15,
+    "heat": 16,
     "firstSeen": "2026-11-12T03:04:56.173Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -56440,7 +56440,7 @@
       "scoredAt": "2026-11-15T01:57:37.580Z"
     },
     "image": null,
-    "heat": 23,
+    "heat": 24,
     "firstSeen": "2026-11-15T01:57:37.580Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -59814,7 +59814,7 @@
       "scoredAt": "2026-11-17T04:33:15.070Z"
     },
     "image": null,
-    "heat": 15,
+    "heat": 16,
     "firstSeen": "2026-11-17T04:33:15.070Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -66190,7 +66190,7 @@
       "model": null,
       "scoredAt": "2026-11-18T03:43:51.188Z"
     },
-    "heat": 23,
+    "heat": 22,
     "firstSeen": "2026-11-18T03:43:51.188Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -73439,7 +73439,7 @@
       "scoredAt": "2026-11-19T03:34:31.864Z"
     },
     "image": null,
-    "heat": 20,
+    "heat": 21,
     "firstSeen": "2026-11-19T03:34:31.864Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -89906,7 +89906,7 @@
       "model": null,
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -90045,7 +90045,7 @@
       "model": null,
       "scoredAt": "2026-11-24T06:06:51.367Z"
     },
-    "heat": 32,
+    "heat": 31,
     "firstSeen": "2026-11-24T06:06:51.367Z",
     "fetchedAt": null,
     "titleZh": null,
@@ -108074,7 +108074,7 @@
       "gpu",
       "Assembly"
     ],
-    "engagement": 9404,
+    "engagement": 9449,
     "aiSelected": true,
     "origin": "github",
     "aiNote": null,
